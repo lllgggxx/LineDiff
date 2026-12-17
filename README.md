@@ -1,5 +1,9 @@
 # LineDiff
 
+**[下载 Windows x64 便携版](https://github.com/lllgggxx/LineDiff/releases/latest/download/LineDiff-Windows-x64.zip)** · [版本说明与 SHA-256](https://github.com/lllgggxx/LineDiff/releases/latest)
+
+解压 ZIP 后双击 `LineDiff.exe` 即可运行，无需安装或编译。对比本地文件无需 Git。查看仓库时，请确保命令行能运行 `git`。当前程序未签名，Windows 可能显示安全提示。
+
 [English](README.en.md) · [使用手册与快捷键](docs/guide.zh-CN.md) · [项目声明](NOTICE.md) · [MIT](LICENSE)
 
 LineDiff 是用 Rust 和 Win32 编写的 Windows x64 本地差异查看器。拖入两个文件就能左右对比，也可以打开 Git 仓库，从整个项目的变更一路看到某行代码。

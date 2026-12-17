@@ -1,5 +1,9 @@
 # LineDiff
 
+**[Download for Windows x64](https://github.com/lllgggxx/LineDiff/releases/latest/download/LineDiff-Windows-x64.zip)** · [Release notes and SHA-256](https://github.com/lllgggxx/LineDiff/releases/latest)
+
+Extract the ZIP and run `LineDiff.exe`. No installation or compilation is required. Click **English** on the welcome screen. Git on PATH is needed only for repository review. The current build is unsigned, so Windows may show a security warning.
+
 [简体中文](README.md) · [User guide and shortcuts](docs/guide.en.md) · [Project notices](NOTICE.md) · [MIT](LICENSE)
 
 LineDiff is a native Windows x64 diff viewer built with Rust and Win32. Drop in two files to compare them side by side, or open a local Git repository to go from a project overview to the lines that changed.
